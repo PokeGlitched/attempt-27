@@ -1,3 +1,18 @@
+@font-face {
+    font-family: IBMPlexMonoBold;
+    src: url(fonts/IBMPlexMono-Bold.ttf);
+}
+
+@font-face {
+    font-family: IBMPlexMonoLightItalic;
+    src: url(fonts/IBMPlexMono-LightItalic.ttf);
+}
+
+@font-face {
+    font-family: IBMPlexMonoRegular;
+    src: url(fonts/IBMPlexMono-Regular.ttf);
+}
+
 :root {
     --bg: #15191D;
     --text-color: #F4EFEA;
