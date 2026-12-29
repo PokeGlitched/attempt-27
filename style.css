@@ -19,6 +19,10 @@
     --blue: #859BFF;
     --green: #62D69A;
     --red: #F27D9D;
+
+    --title: IBMPlexMonoBold;
+    --expressive: IBMPlexMonoLightItalic;
+    --regular: IBMPlexMonoRegular;
 }
 
 body {
