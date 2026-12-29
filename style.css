@@ -1,5 +1,9 @@
 :root {
-    --bg: #303030
+    --bg: #15191D;
+    --accent-color: #F4EFEA;
+    --blue: #859BFF;
+    --green: #62D69A;
+    --red: #F27D9D;
 }
 
 body {
