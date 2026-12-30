@@ -1,16 +1,16 @@
 @font-face {
-    font-family: IBMPlexMonoBold;
-    src: url(fonts/IBMPlexMono-Bold.ttf);
+    font-family: "IBMPlexMonoBold";
+    src: url(/fonts/IBMPlexMono-Bold.ttf);
 }
 
 @font-face {
-    font-family: IBMPlexMonoLightItalic;
-    src: url(fonts/IBMPlexMono-LightItalic.ttf);
+    font-family: "IBMPlexMonoLightItalic";
+    src: url(/fonts/IBMPlexMono-LightItalic.ttf);
 }
 
 @font-face {
-    font-family: IBMPlexMonoRegular;
-    src: url(fonts/IBMPlexMono-Regular.ttf);
+    font-family: "IBMPlexMonoRegular";
+    src: url(/fonts/IBMPlexMono-Regular.ttf);
 }
 
 :root {
@@ -20,12 +20,24 @@
     --personal: #c97a8b;
     --physical: #759B82;
 
-    --title: IBMPlexMonoBold;
-    --expressive: IBMPlexMonoLightItalic;
-    --regular: IBMPlexMonoRegular;
+    --title: "IBMPlexMonoBold";
+    --expressive: "IBMPlexMonoLightItalic";
+    --regular: "IBMPlexMonoRegular";
 }
 
 body {
     background-color: var(--bg);
     color: var(--text-color);
+}
+
+h1 {
+    font-family: var(--title);
+}
+
+h2 {
+    font-family: var(--expressive);
+}
+
+p, button {
+    font-family: var(--regular);
 }
