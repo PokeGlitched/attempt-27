@@ -16,9 +16,9 @@
 :root {
     --bg: #15191D;
     --text-color: #F4EFEA;
-    --blue: #859BFF;
-    --green: #62D69A;
-    --red: #F27D9D;
+    --educational: #7B93C4;
+    --personal: #c97a8b;
+    --physical: #759B82;
 
     --title: IBMPlexMonoBold;
     --expressive: IBMPlexMonoLightItalic;
