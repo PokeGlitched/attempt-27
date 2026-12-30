@@ -41,3 +41,19 @@ h2 {
 p, button {
     font-family: var(--regular);
 }
+
+#container {
+    display: grid;
+      grid-template-columns: 1fr;
+    grid-template-rows: 2fr 1fr 4fr 4fr 4fr;
+    gap: 16px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+        "."
+        "."
+        "."
+        "."
+        ".";
+    width: 100%;
+    height: 100%;
+}
