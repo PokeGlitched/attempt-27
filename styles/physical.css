@@ -96,7 +96,15 @@ li a:hover {
     filter: brightness(0.90);
 }
 
-.container {  display: grid;
+.outerClipboard {
+    background-color: burlywood;
+    border: burlywood 5px solid;
+    border-radius: 4px;
+}
+
+.container {
+    background-color: var(--text-color);
+    display: grid;
     grid-template-columns: 1.5fr 2fr 2.5fr;
     grid-template-rows: 1fr 1fr 1fr 1.5fr;
     gap: 16px 16px;
