@@ -46,7 +46,7 @@ const day = document.getElementById("day")
 
 const month = document.getElementById("month")
 
-const group = document.getElementById("title")
+const group = document.getElementById("group")
 
 window.addEventListener("DOMContentLoaded", () => {
     day.textContent = `${currentDate.getDay()}`
