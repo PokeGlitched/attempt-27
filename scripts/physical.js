@@ -38,6 +38,17 @@ const workoutData = {
 //#endregion
 //#region engine
 
+const finalOutput = document.getElementById("exerciseList")
 
+const currentDate = new Date()
+
+const day = document.getElementById("day")
+
+const month = document.getElementById("month")
+
+window.addEventListener("DOMContentLoaded", () => {
+    day.textContent = `${currentDate.getDay()}`
+    month.textContent = `${currentDate.getMonth()}`
+})
 
 //#endregion
