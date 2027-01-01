@@ -2,7 +2,7 @@
 
 const levelText = document.getElementById("workoutStrength")
 
-const injuredButton = document.getElementById("injured")
+const injuredButton = document.getElementById("injury")
 
 const easyButton = document.getElementById("easy")
 
