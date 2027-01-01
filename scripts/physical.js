@@ -27,7 +27,6 @@ hardButton.addEventListener("click", () => {
 })
 
 //#endregion
-
 //#region workoutData
 const workoutData = {
     pushups: ["triceps", "back", "shoulder", "chest"],
@@ -37,4 +36,8 @@ const workoutData = {
     run: "run"
 }
 //#endregion
+//#region engine
 
+
+
+//#endregion

@@ -238,3 +238,8 @@ button:hover, button:focus {
     background-color: var(--personal) !important;
     filter: brightness(0.90) !important;
 }
+
+span {
+    font-family: var(--title);
+    font-size: larger;
+}
