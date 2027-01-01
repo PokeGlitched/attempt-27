@@ -212,7 +212,7 @@ button {
     transition: ease 250ms;
 
     :hover, :focus {
-        background-color: #759B82;
-        filter: brightness(0.90);
+        background-color: #759B82 !important;
+        filter: brightness(0.90) !important;
     }
 }
