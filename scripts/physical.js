@@ -27,3 +27,14 @@ hardButton.addEventListener("click", () => {
 })
 
 //#endregion
+
+//#region workoutData
+const workoutData = {
+    pushups: ["triceps", "back", "shoulder", "chest"],
+    lower: ["squats", "split-squats", "lunges", "reverse-lunges", "calf-raises"],
+    core: ["wall-sit", "plank", "dead-bugs", "crunch", "sit-ups"],
+    jump: ["laterals", "pogos", "squat-jumps", "max-effort", "split-squat-jumps"],
+    run: "run"
+}
+//#endregion
+
