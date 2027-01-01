@@ -116,9 +116,14 @@ li a:hover {
     text-align: center;
 }
 
-.date { grid-area: date; }
+.date {
+    grid-area: date;
+    align-content: center;
+    text-align: center;
+}
 
-.buttons {  display: grid;
+.buttons {
+    display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 0px 0px;
@@ -129,18 +134,50 @@ li a:hover {
     grid-area: buttons;
 }
 
-.injured { grid-area: injured; }
+.injured {
+    grid-area: injured;
+    align-content: center;
+    text-align: center;
+}
 
-.easy { grid-area: easy; }
+.easy {
+    grid-area: easy;
+    align-content: center;
+    text-align: center;
+}
 
-.med { grid-area: med; }
+.med {
+    grid-area: med;
+    align-content: center;
+    text-align: center;
+}
 
-.hard { grid-area: hard; }
+.hard {
+    grid-area: hard;
+    align-content: center;
+    text-align: center;
+}
 
-.workout { grid-area: workout; }
+.workout {
+    grid-area: workout;
+    align-content: center;
+    text-align: center;
+}
 
-.title { grid-area: title; }
+.title {
+    grid-area: title;
+    align-content: center;
+    text-align: center;
+}
 
-.group { grid-area: group; }
+.group {
+    grid-area: group;
+    align-content: center;
+    text-align: center;
+}
 
-.level { grid-area: level; }
+.level {
+    grid-area: level;
+    align-content: center;
+    text-align: center;
+}
