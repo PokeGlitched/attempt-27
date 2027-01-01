@@ -110,7 +110,11 @@ li a:hover {
     height: 100%;
 }
 
-.month { grid-area: month; }
+.month {
+    grid-area: month;
+    align-content: center;
+    text-align: center;
+}
 
 .date { grid-area: date; }
 
