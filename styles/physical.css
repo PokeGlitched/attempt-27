@@ -210,9 +210,31 @@ button {
     background-color: var(--bg) !important;
     color: var(--text-color) !important;
     transition: ease 250ms;
+    border: 2px solid burlywood;
+}
 
-    :hover, :focus {
-        background-color: #759B82 !important;
-        filter: brightness(0.90) !important;
-    }
+button:hover, button:focus {
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+#injury:hover, #injury:focus {
+    background-color: var(--text-color) !important;
+    color: var(--bg) !important;
+    filter: brightness(0.90) !important;
+}
+
+#easy:hover, #easy:focus {
+    background-color: var(--physical) !important;
+    filter: brightness(0.90) !important;
+}
+
+#med:hover, #med:focus {
+    background-color: var(--educational) !important;
+    filter: brightness(0.90) !important;
+}
+
+#hard:hover, #hard:focus {
+    background-color: var(--personal) !important;
+    filter: brightness(0.90) !important;
 }
