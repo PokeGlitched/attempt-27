@@ -81,17 +81,17 @@ li a:hover {
     filter: brightness(0.90);
 }
 
-#edu a:hover {
+#edu:hover {
     background-color: var(--educational);
     filter: brightness(0.90);
 }
 
-#per a:hover {
+#per:hover {
     background-color: var(--personal);
     filter: brightness(0.90);
 }
 
-#gym a:hover {
+#gym:hover {
     background-color: var(--physical);
     filter: brightness(0.90);
 }
