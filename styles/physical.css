@@ -39,7 +39,7 @@ h1 {
     font-family: var(--title);
 }
 
-h2 {
+h2, ul, li, a {
     font-family: var(--expressive);
 }
 
