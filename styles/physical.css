@@ -55,25 +55,43 @@ button {
 }
 
 ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  background-color: #333;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--text-color);
+    filter: brightness(0.80);
 }
 
 li {
-  float: left;
+    float: left;
 }
 
 li a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
+    display: block;
+    color: var(--text-color);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: ease 250ms;
 }
 
 li a:hover {
-  background-color: #111;
+    background-color: var(--bg);
+    filter: brightness(0.90);
+}
+
+#edu a:hover {
+    background-color: var(--educational);
+    filter: brightness(0.90);
+}
+
+#per a:hover {
+    background-color: var(--personal);
+    filter: brightness(0.90);
+}
+
+#gym a:hover {
+    background-color: var(--physical);
+    filter: brightness(0.90);
 }
