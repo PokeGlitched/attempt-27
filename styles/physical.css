@@ -53,3 +53,14 @@ button {
     border-color: var(--text-color);
     border-style: dotted outset;
 }
+
+.topList {
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-template-rows: 1fr; 
+    gap: 0px 16px; 
+    grid-template-areas: 
+    ". . ."; 
+    width: 100dvh;
+    height: 4rem;
+}
