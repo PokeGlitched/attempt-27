@@ -29,11 +29,11 @@ hardButton.addEventListener("click", () => {
 //#endregion
 //#region workoutData
 const workoutData = {
-    pushups: ["triceps", "back", "shoulder", "chest"],
-    lower: ["squats", "split-squats", "lunges", "reverse-lunges", "calf-raises"],
-    core: ["wall-sit", "plank", "dead-bugs", "crunch", "sit-ups"],
-    jump: ["laterals", "pogos", "squat-jumps", "max-effort", "split-squat-jumps"],
-    run: "run"
+    "Push-ups": ["triceps", "back", "shoulder", "chest"],
+    "Lower Body": ["squats", "split-squats", "lunges", "reverse-lunges", "calf-raises"],
+    "Core Workout": ["wall-sit", "plank", "dead-bugs", "crunch", "sit-ups"],
+    "Vertical Workout": ["laterals", "pogos", "squat-jumps", "max-effort", "split-squat-jumps"],
+    "Weekly Run": "run"
 }
 //#endregion
 //#region engine
@@ -46,9 +46,19 @@ const day = document.getElementById("day")
 
 const month = document.getElementById("month")
 
+const group = document.getElementById("title")
+
 window.addEventListener("DOMContentLoaded", () => {
     day.textContent = `${currentDate.getDay()}`
     month.textContent = `${currentDate.getMonth()}`
+
+    let today = Temporal.Now.plainDateISO().since("2027-01-01").days
+
+    let workoutNumber = (today % 5)
+
+    let currentWorkoutGroup = Object.keys(workoutData)[workoutNumber]
+
+    group.textContent = `${currentWorkoutGroup}`
 })
 
 //#endregion
