@@ -159,13 +159,13 @@ function createWorkout() {
         finalOutput.textContent = ""
         finalOutput.style.whiteSpace = "pre-line"
         
+        let repMult
+
+        if (currentDifficulty === "Hard") {
+            repMult = 1.5
+        } else repMult = 1
+
         for (let i = 0; i < exercisesAmount; i++) {
-            let repMult
-
-            if (currentDifficulty === "Hard") {
-                repMult = 1.5
-            } else repMult = 1
-
             if (((todayExercises[i][sets] * repMult) % 1) !== 0) {
                 finalOutput.textContent += `${todayExercises[i]} - ${todayExercises[i][sets]} x ${todayExercises[i][reps]} \n`
             } 
