@@ -271,19 +271,19 @@ function checkStreak() {
             streakNumber.textContent = 0
             let currentStreakNumber = 0
             dateOfCheck = new Date
-            JSON.stringify(currentStreakNumber)
-            JSON.stringify(dateOfCheck)
+            localStorage.setItem("currentStreakNumber", JSON.stringify(currentStreakNumber))
+            localStorage.setItem("dateOfCheck", JSON.stringify(dateOfCheck))
         } else {
-            let currentStreakNumber = JSON.parse("currentStreakNumber")
+            let currentStreakNumber = JSON.parse(localStorage.getItem("currentStreakNumber"))
             streakNumber.textContent = `${currentStreakNumber}`
             streakChange = false
             dateOfCheck = new Date
         }
     } else {
         streakChange = false
-        JSON.stringify(streakChange)
-        let dateOfCheck = new Date
-        JSON.stringify(dateOfCheck)
+        localStorage.setItem("streakChange", JSON.stringify(streakChange))
+        dateOfCheck = new Date
+        localStorage.setItem("dateOfCheck", JSON.stringify(dateOfCheck))
         checkStreak()
     }
 }
@@ -294,14 +294,14 @@ function updateStreak() {
         if (streakChange === false) {
             streakNumber.textContent = 0
             let currentStreakNumber = 0
-            JSON.stringify(currentStreakNumber)
+            localStorage.setItem("currentStreakNumber", JSON.stringify(currentStreakNumber))
         } else {
-            let currentStreakNumber = JSON.parse("currentStreakNumber")
+            let currentStreakNumber = JSON.parse(localStorage.getItem("currentStreakNumber"))
             streakNumber.textContent = `${currentStreakNumber}`
         } 
     } else {
         streakChange = false
-        JSON.stringify(streakChange)
+        localStorage.setItem("streakChange", JSON.stringify(streakChange))
         checkStreak()
     }
 }
