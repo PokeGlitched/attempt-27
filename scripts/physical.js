@@ -48,6 +48,34 @@ const month = document.getElementById("month")
 
 const group = document.getElementById("group")
 
+function createWorkout() {
+    if (group.textContent !== "run") {
+        let currentWorkoutGroup = group.textContent
+
+        let potentialExercises = workoutData[currentWorkoutGroup]
+
+        let currentDifficulty = levelText.textContent
+
+        let exercisesAmount = 0
+
+        if (currentDifficulty === "Rehab") {
+            exercisesAmount = 1
+        } else if (currentDifficulty === "Easy") {
+            exercisesAmount = 2
+        } else if (currentDifficulty === "Medium") {
+            exercisesAmount = 3
+        } else if (currentDifficulty === "Hard") {
+            exercisesAmount = 4
+        }
+
+        for (let i = 0; i < exercisesAmount + 1; i++) {
+            
+        }
+        }
+    
+}
+
+
 window.addEventListener("DOMContentLoaded", () => {
     day.textContent = `${currentDate.getDay()}`
     month.textContent = `${currentDate.getMonth()}`
