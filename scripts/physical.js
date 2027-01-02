@@ -179,6 +179,9 @@ function createWorkout() {
             }
         }
     } else {
+
+        let currentDifficulty = levelText.textContent
+
         let mileage = (Math.round(Math.random() * 3)) + 2
         if (currentDifficulty === "Hard") {
             mileage += 2
