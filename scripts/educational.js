@@ -26,7 +26,7 @@ makeNewStep.addEventListener("click", () => {
 
         activeStep = step
         
-        dragButton.setPointerCapture(e)
+        dragButton.setPointerCapture(e.pointerId)
     })
 
     dragButton.addEventListener("pointerup", () => {
@@ -40,7 +40,7 @@ makeNewStep.addEventListener("click", () => {
     dragButton.addEventListener("pointermove", (e) => {
         if (activeStep !== step) return 
 
-        let nextStep = Array.from(allSteps.children).filter(activeStep).find((item) => {
+        let nextStep = Array.from(allSteps.children).filter((aS) => aS !== step).find((item) => {
             const box = item.getBoundingClientRect()
             return e.clientY < box.top + box.height / 2
         })
@@ -49,6 +49,10 @@ makeNewStep.addEventListener("click", () => {
         } else {
             allSteps.append(step)
         }
+    })
+
+    dragButton.addEventListener("lostpointercapture", () => {
+        activeStep = null
     })
 
     dragButton.style.touchAction = "none"
