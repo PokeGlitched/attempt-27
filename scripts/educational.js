@@ -27,6 +27,10 @@ makeNewStep.addEventListener("click", () => {
         activeStep = null
     })
 
+    dragButton.addEventListener("pointercancel", () => {
+        activeStep = null
+    })
+
     dragButton.addEventListener("pointermove", (e) => {
         if (activeStep !== step) return 
 
