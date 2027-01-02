@@ -1,0 +1,101 @@
+@font-face {
+    font-family: "IBMPlexMonoBold";
+    src: url(/fonts/IBMPlexMono-Bold.ttf);
+}
+
+@font-face {
+    font-family: "IBMPlexMonoThinItalic";
+    src: url(/fonts/IBMPlexMono-ThinItalic.ttf);
+}
+
+@font-face {
+    font-family: "IBMPlexMonoRegular";
+    src: url(/fonts/IBMPlexMono-Regular.ttf);
+}
+
+:root {
+    --bg: #15191D;
+    --text-color: #F4EFEA;
+    --warmer-tc: #F5EDE2;
+    --educational: #7B93C4;
+    --personal: #c97a8b;
+    --physical: #759B82;
+
+    --title: "IBMPlexMonoBold";
+    --expressive: "IBMPlexMonoThinItalic";
+    --regular: "IBMPlexMonoRegular";
+}
+
+body, h1, h2 {
+    margin-top: 0;
+    margin-bottom: 0; 
+}
+
+* {
+    background-color: var(--bg);
+    color: var(--text-color);
+}
+
+h1, h3 {
+    font-family: var(--title);
+}
+
+h2, ul, li, a {
+    font-family: var(--expressive);
+}
+
+p, button {
+    font-family: var(--regular);
+}
+
+button {
+    border: 2px solid;
+    border-radius: 4px;
+    border-color: var(--text-color);
+    border-style: dotted outset;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--text-color);
+    filter: brightness(0.80);
+    height: 10dvh;
+}
+
+li {
+    float: left;
+    height: 10dvh;
+    align-content: center;
+}
+
+li a {
+    display: block;
+    color: var(--text-color);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: ease 250ms;
+}
+
+li a:hover {
+    background-color: var(--bg);
+    filter: brightness(0.90);
+}
+
+#edu:hover {
+    background-color: var(--educational);
+    filter: brightness(0.90);
+}
+
+#per:hover {
+    background-color: var(--personal);
+    filter: brightness(0.90);
+}
+
+#gym:hover {
+    background-color: var(--physical);
+    filter: brightness(0.90);
+}
