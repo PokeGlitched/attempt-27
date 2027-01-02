@@ -18,6 +18,10 @@ makeNewStep.addEventListener("click", () => {
     let dragButton = document.createElement("button")
 
     dragButton.addEventListener("pointerdown", (e) => {
+        if (e.pointerType === "mouse" && e.button !== 0) return
+
+        e.preventDefault()
+
         activeStep = step
         
         dragButton.setPointerCapture(e)
@@ -45,6 +49,9 @@ makeNewStep.addEventListener("click", () => {
         }
     })
 
+    dragButton.style.touchAction = "none"
+    dragButton.type = "button"
+
     let stepText = document.createElement("span")
 
     stepText.textContent = newStepText
@@ -57,6 +64,7 @@ makeNewStep.addEventListener("click", () => {
     checkButton.style.color = "var(--text-color)"
 
     checkButton.textContent = "."
+    checkButton.type = "button"
     
     step.append(dragButton)
     step.append(stepText)
