@@ -137,7 +137,7 @@ function createWorkout() {
     if (group.textContent !== "Weekly Run") {
         let currentWorkoutGroup = group.textContent
 
-        let potentialExercises = workoutData[currentWorkoutGroup]
+        let potentialExercises = Object.entries(workoutData[currentWorkoutGroup])
 
         for (let i = potentialExercises.length - 1; i >= 1; i--) {
                 const j = Math.floor(Math.random() * (i + 1));
@@ -172,7 +172,7 @@ function createWorkout() {
         for (let i = 0; i < Math.min(exercisesAmount, todayEntries.length); i++) {
             const [exercise, { sets, reps }] = todayEntries[i]
 
-            if (((sets * repMult) % 1) !== 0) { // if "sets" isn't nicely multiplicable by 1.5
+            if (((sets * repMult) % 1) !== 0) {
                 finalOutput.textContent += `${exercise} - ${sets} x ${reps * repMult} \n`
             } else {
                 finalOutput.textContent += `${exercise} - ${sets * repMult} x ${reps} \n`
