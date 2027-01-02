@@ -230,8 +230,8 @@ window.addEventListener("DOMContentLoaded", () => {
 
     createWorkout()
 })
-
-
+//#endregion
+//#region streak
 const dailyDone = document.getElementById("dailyDone")
 
 const dailyDoneText = document.getElementById("dailyDoneText")
@@ -264,7 +264,38 @@ correctDifficulty.addEventListener("click", () => {
 const streakNumber = document.getElementById("streakNumber")
 
 function checkStreak() {
-    
+    let streakChange = (JSON.parse("streakChange"))
+    if (streakChange !== undefined || streakChange !== null) {
+        if (streakChange === false) {
+            streakNumber.textContent = 0
+            let currentStreakNumber = 0
+            JSON.stringify(currentStreakNumber)
+        } else {
+            let currentStreakNumber = JSON.parse("currentStreakNumber")
+            streakNumber.textContent = `${currentStreakNumber}`
+        }
+    } else {
+        streakChange = false
+        JSON.stringify(streakChange)
+        checkStreak()
+    }
 }
 
+function updateStreak {
+    let streakChange = (JSON.parse("streakChange"))
+    if (streakChange !== undefined || streakChange !== null) {
+        if (streakChange === false) {
+            streakNumber.textContent = 0
+            let currentStreakNumber = 0
+            JSON.stringify(currentStreakNumber)
+        } else {
+            let currentStreakNumber = JSON.parse("currentStreakNumber")
+            streakNumber.textContent = `${currentStreakNumber}`
+        } 
+    } else {
+        streakChange = false
+        JSON.stringify(streakChange)
+        checkStreak()
+    }
+}
 //#endregion
