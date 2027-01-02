@@ -99,3 +99,7 @@ li a:hover {
     background-color: var(--physical);
     filter: brightness(0.90);
 }
+
+.shaded {
+    filter: brightness(0.90);
+}

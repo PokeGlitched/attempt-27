@@ -7,10 +7,12 @@ const allSteps = document.getElementById("steps")
 let activeStep = null
 
 document.addEventListener("pointerup", () => {
+    activeStep.classList.remove("shaded")
     activeStep = null
 })
 
 document.addEventListener("pointercancel", () => {
+    activeStep.classList.remove("shaded")
     activeStep = null
 })
 
@@ -37,6 +39,11 @@ makeNewStep.addEventListener("click", () => {
 
     let step = document.createElement("div")
 
+    step.style.width = "fit-content"
+    step.style.padding = "2px"
+    step.style.borderRadius = "2px"
+    step.style.backgroundColor = "var(--warmer-tc)"
+
     let dragButton = document.createElement("button")
 
     dragButton.textContent = "⠿"
@@ -47,6 +54,7 @@ makeNewStep.addEventListener("click", () => {
         e.preventDefault()
 
         activeStep = step
+        activeStep.classList.add("shaded")
     })
 
     dragButton.style.touchAction = "none"
