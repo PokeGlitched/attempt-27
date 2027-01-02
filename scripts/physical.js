@@ -144,13 +144,13 @@ function createWorkout() {
                 [potentialExercises[i], potentialExercises[j]] = [potentialExercises[j], potentialExercises[i]];
         }
 
-        let currentDifficulty = levelText.textContent
+        let correctDifficulty = levelText.textContent
 
         let exercisesAmount = 0
 
-        if (currentDifficulty === "Rehab" || currentDifficulty === "Easy") {
+        if (correctDifficulty === "Rehab" || correctDifficulty === "Easy") {
             exercisesAmount = 2
-        } else if (currentDifficulty === "Medium" || currentDifficulty === "Hard") {
+        } else if (correctDifficulty === "Medium" || correctDifficulty === "Hard") {
             exercisesAmount = 4
         }
 
@@ -161,7 +161,7 @@ function createWorkout() {
         
         let repMult
 
-        if (currentDifficulty === "Hard") {
+        if (correctDifficulty === "Hard") {
             repMult = 1.5
         } else repMult = 1
         
@@ -180,17 +180,17 @@ function createWorkout() {
         }
     } else {
 
-        let currentDifficulty = levelText.textContent
+        let correctDifficulty = levelText.textContent
 
         let mileage = (Math.round(Math.random() * 3)) + 2
         
-        if (currentDifficulty === "Rehab") {
+        if (correctDifficulty === "Rehab") {
             mileage = (Math.round(Math.random())) + 1
-        } else if (currentDifficulty === "Easy") {
+        } else if (correctDifficulty === "Easy") {
             mileage -= 1
-        } else if (currentDifficulty === "Medium") {
+        } else if (correctDifficulty === "Medium") {
             mileage += 0
-        } else if (currentDifficulty === "Hard") {
+        } else if (correctDifficulty === "Hard") {
             mileage += 2
         }
 
@@ -202,13 +202,13 @@ function createWorkout() {
         finalOutput.textContent += `OR \n`
         
         let time = (Math.round(Math.random() * 4)) + 2
-        if (currentDifficulty === "Rehab") {
+        if (correctDifficulty === "Rehab") {
             time = (Math.round(Math.random())) + 1
-        } else if (currentDifficulty === "Easy") {
+        } else if (correctDifficulty === "Easy") {
             time -= 1
-        } else if (currentDifficulty === "Medium") {
+        } else if (correctDifficulty === "Medium") {
             time += 0
-        } else if (currentDifficulty === "Hard") {
+        } else if (correctDifficulty === "Hard") {
             time += 2
         }
         finalOutput.textContent += `${time * 10} minute long run today`
@@ -243,6 +243,21 @@ dailyDone.addEventListener("click", () => {
     } else {
         dailyDone.classList.add("strikethrough")
         dailyDoneText.classList.add("strikethrough")
+    }
+})
+
+
+const correctDifficulty = document.getElementById("correctDifficulty")
+
+const correctDifficultyText = document.getElementById("correctDifficultyText")
+
+correctDifficulty.addEventListener("click", () => {
+    if (correctDifficultyText.classList.contains("strikethrough")) {
+        correctDifficulty.classList.remove("strikethrough")
+        correctDifficultyText.classList.remove("strikethrough")
+    } else {
+        correctDifficulty.classList.add("strikethrough")
+        correctDifficultyText.classList.add("strikethrough")
     }
 })
 
