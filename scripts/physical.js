@@ -232,35 +232,6 @@ window.addEventListener("DOMContentLoaded", () => {
 })
 //#endregion
 //#region streak
-const dailyDone = document.getElementById("dailyDone")
-
-const dailyDoneText = document.getElementById("dailyDoneText")
-
-dailyDone.addEventListener("click", () => {
-    if (dailyDoneText.classList.contains("strikethrough")) {
-        dailyDone.classList.remove("strikethrough")
-        dailyDoneText.classList.remove("strikethrough")
-    } else {
-        dailyDone.classList.add("strikethrough")
-        dailyDoneText.classList.add("strikethrough")
-    }
-})
-
-
-const correctDifficulty = document.getElementById("correctDifficulty")
-
-const correctDifficultyText = document.getElementById("correctDifficultyText")
-
-correctDifficulty.addEventListener("click", () => {
-    if (correctDifficultyText.classList.contains("strikethrough")) {
-        correctDifficulty.classList.remove("strikethrough")
-        correctDifficultyText.classList.remove("strikethrough")
-    } else {
-        correctDifficulty.classList.add("strikethrough")
-        correctDifficultyText.classList.add("strikethrough")
-    }
-})
-
 const streakNumber = document.getElementById("streakNumber")
 
 function checkStreak() {
@@ -305,4 +276,33 @@ function updateStreak() {
         checkStreak()
     }
 }
+
+const dailyDone = document.getElementById("dailyDone")
+
+const dailyDoneText = document.getElementById("dailyDoneText")
+
+dailyDone.addEventListener("click", () => {
+    if (dailyDoneText.classList.contains("strikethrough")) {
+        dailyDone.classList.remove("strikethrough")
+        dailyDoneText.classList.remove("strikethrough")
+    } else {
+        dailyDone.classList.add("strikethrough")
+        dailyDoneText.classList.add("strikethrough")
+    }
+})
+
+
+const correctDifficulty = document.getElementById("correctDifficulty")
+
+const correctDifficultyText = document.getElementById("correctDifficultyText")
+
+correctDifficulty.addEventListener("click", () => {
+    if (correctDifficultyText.classList.contains("strikethrough")) {
+        correctDifficulty.classList.remove("strikethrough")
+        correctDifficultyText.classList.remove("strikethrough")
+    } else {
+        correctDifficulty.classList.add("strikethrough")
+        correctDifficultyText.classList.add("strikethrough")
+    }
+})
 //#endregion
