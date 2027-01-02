@@ -28,7 +28,15 @@ makeNewStep.addEventListener("click", () => {
     dragButton.addEventListener("pointermove", (e) => {
         if (activeStep !== step) return 
 
-        Array.from(allSteps.children)
+        let nextStep = Array.from(allSteps.children).filter(activeStep).find((item) => {
+            const box = item.getBoundingClientRect()
+            return e.clientY < box.top + box.height / 2
+        })
+        if (nextStep) {
+            allSteps.insertBefore(step, nextStep)
+        } else {
+            allSteps.append(step)
+        }
     })
 
     let stepText = document.createElement("span")
