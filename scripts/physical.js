@@ -285,9 +285,28 @@ dailyDone.addEventListener("click", () => {
     if (dailyDoneText.classList.contains("strikethrough")) {
         dailyDone.classList.remove("strikethrough")
         dailyDoneText.classList.remove("strikethrough")
+
+        let currentStreakNumber = JSON.parse(localStorage.getItem("currentStreakNumber"))
+
+        currentStreakNumber -= 1
+
+        if (currentStreakNumber < 0) currentStreakNumber = 0
+
+        streakNumber.textContent = `${currentStreakNumber}`
+
+        localStorage.setItem(JSON.stringify(currentStreakNumber))
+
     } else {
         dailyDone.classList.add("strikethrough")
         dailyDoneText.classList.add("strikethrough")
+
+        let currentStreakNumber = JSON.parse(localStorage.getItem("currentStreakNumber"))
+
+        currentStreakNumber += 1
+
+        streakNumber.textContent = `${currentStreakNumber}`
+
+        localStorage.setItem(JSON.stringify(currentStreakNumber))
     }
 })
 
