@@ -59,6 +59,11 @@ function createWorkout() {
 
         let potentialExercises = workoutData[currentWorkoutGroup]
 
+        for (let i = potentialExercises.length - 1; i >= 1; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [potentialExercises[i], potentialExercises[j]] = [potentialExercises[j], potentialExercises[i]];
+        }
+
         let currentDifficulty = levelText.textContent
 
         let exercisesAmount = 0
