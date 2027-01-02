@@ -179,14 +179,22 @@ function createWorkout() {
             }
         }
     } else {
-        let mileOrTime = Math.random()
-        if (mileOrTime > 0.5) {
-            let mileage = (Math.round(Math.random() * 4)) + 3
-            finalOutput.textContent = `${mileage} mile long run today!`
-        } else {
-            let time = (Math.round(Math.random() * 40)) + 20
-            finalOutput.textContent = `${time} minute long run today`
+        let mileage = (Math.round(Math.random() * 3)) + 2
+        if (currentDifficulty === "Hard") {
+            mileage += 2
         }
+        finalOutput.textContent = ""
+        finalOutput.style.whiteSpace = "pre-line"
+
+        finalOutput.textContent += `${mileage} mile long run today! \n`
+        
+        finalOutput.textContent += `OR \n`
+        
+        let time = (Math.round(Math.random() * 4)) + 2
+        if (currentDifficulty === "Hard") {
+            time += 2
+        }
+        finalOutput.textContent += `${time * 10} minute long run today`
     }
 }
 
@@ -197,7 +205,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
     let today = Temporal.Now.plainDateISO().since("2027-01-01").days
 
-    let workoutNumber = (today % 5)
+    let workoutNumber = (today % 5) + 3
 
     let currentWorkoutGroup = Object.keys(workoutData)[workoutNumber]
 
