@@ -183,9 +183,17 @@ function createWorkout() {
         let currentDifficulty = levelText.textContent
 
         let mileage = (Math.round(Math.random() * 3)) + 2
-        if (currentDifficulty === "Hard") {
+        
+        if (currentDifficulty === "Rehab") {
+            mileage = (Math.round(Math.random())) + 1
+        } else if (currentDifficulty === "Easy") {
+            mileage -= 1
+        } else if (currentDifficulty === "Medium") {
+            mileage += 0
+        } else if (currentDifficulty === "Hard") {
             mileage += 2
         }
+
         finalOutput.textContent = ""
         finalOutput.style.whiteSpace = "pre-line"
 
@@ -197,7 +205,7 @@ function createWorkout() {
         if (currentDifficulty === "Rehab") {
             time = (Math.round(Math.random())) + 1
         } else if (currentDifficulty === "Easy") {
-            time -= 2
+            time -= 1
         } else if (currentDifficulty === "Medium") {
             time += 0
         } else if (currentDifficulty === "Hard") {
