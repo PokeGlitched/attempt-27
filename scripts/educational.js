@@ -17,8 +17,18 @@ makeNewStep.addEventListener("click", () => {
 
     let dragButton = document.createElement("button")
 
-    dragButton.addEventListener("click", () => {
-        
+    dragButton.addEventListener("pointerdown", () => {
+        activeStep = step
+    })
+
+    dragButton.addEventListener("pointerup", () => {
+        activeStep = null
+    })
+
+    dragButton.addEventListener("pointermove", (e) => {
+        if (activeStep !== step) return 
+
+        Array.from(allSteps.children)
     })
 
     let stepText = document.createElement("span")
