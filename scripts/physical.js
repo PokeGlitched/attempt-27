@@ -154,7 +154,7 @@ function createWorkout() {
             exercisesAmount = 4
         }
 
-        let todayExercises = sampleSize(potentialExercises, exercisesAmount)
+        let todayExercises = sampleSize(potentialExercises, exercisesAmount) // [i] is first element
 
         finalOutput.textContent = ""
         finalOutput.style.whiteSpace = "pre-line"
@@ -166,9 +166,9 @@ function createWorkout() {
         } else repMult = 1
 
         for (let i = 0; i < exercisesAmount; i++) {
-            if (((todayExercises[i][sets] * repMult) % 1) !== 0) {
-                finalOutput.textContent += `${todayExercises[i]} - ${todayExercises[i][sets]} x ${todayExercises[i][reps]} \n`
-            } 
+            if (((todayExercises[i][sets] * repMult) % 1) !== 0) { //if sets isn't nicely multiplicable by 1.5
+                finalOutput.textContent += `${Object.keys(todayExercises)[i]} - ${Object.values(todayExercises)[i][sets]} x ${Object.values(todayExercises)[i][reps] * repMult} \n`
+            } else finalOutput.textContent += `${Object.keys(todayExercises)[i]} - ${Object.values(todayExercises)[i][sets] * repMult} x ${Object.values(todayExercises)[i][reps]} \n`
         }     
     } else {
         let mileOrTime = Math.random()
