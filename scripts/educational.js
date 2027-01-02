@@ -9,7 +9,7 @@ makeNewStep.addEventListener("click", () => {
 
     stepInput.textContent = ""
 
-    let step = document.createElement(div)
+    let step = document.createElement("div")
 
     let dragButton = document.createElement("button")
 
