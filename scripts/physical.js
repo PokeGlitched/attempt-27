@@ -36,86 +36,86 @@ hardButton.addEventListener("click", () => {
 const workoutData = {
     "Pushups": {
         "Shoulder Pushups": {
-            sets: 2,
-            reps: 8
+            "sets": 2,
+            "reps": 8
         },
         "Chest Pushups": {
-            sets: 3,
-            reps: 10
+            "sets": 3,
+            "reps": 10
         },
         "Back Pushups": {
-            sets: 2,
-            reps: 10
+            "sets": 2,
+            "reps": 10
         },
         "Tricep Pushups": {
-            sets: 2,
-            reps: 6
+            "sets": 2,
+            "reps": 6
         }
     },
     "Lower Body": {
         "Squats": {
-            sets: 3,
-            reps: 16
+            "sets": 3,
+            "reps": 16
         },
         "Bulgarian Split Squats": {
-            sets: 3,
-            reps: 8
+            "sets": 3,
+            "reps": 8
         },
         "Reverse Lunges": {
-            sets: 2,
-            reps: 10
+            "sets": 2,
+            "reps": 10
         },
         "Lunges": {
-            sets: 2,
-            reps: 10
+            "sets": 2,
+            "reps": 10
         },
         "Calf Raises": {
-            sets: 3,
-            reps: 16
+            "sets": 3,
+            "reps": 16
         }
     },
     "Core Workout": {
         "Dead Bugs": {
-            sets: 3,
-            reps: 8
+            "sets": 3,
+            "reps": 8
         },
         "Plank": {
-            sets: 3,
-            reps: 60
+            "sets": 3,
+            "reps": 60
         },
         "Wall Sit": {
-            sets: 3,
-            reps: 60
+            "sets": 3,
+            "reps": 60
         },
         "Crunches": {
-            sets: 2,
-            reps: 16
+            "sets": 2,
+            "reps": 16
         },
         "Sit Ups": {
-            sets: 2,
-            reps: 12
+            "sets": 2,
+            "reps": 12
         }
     },
     "Vertical Workout": {
         "Max Effort Jumps": {
-            sets: 4,
-            reps: 3
+            "sets": 4,
+            "reps": 3
         },
         "Pogos": {
-            sets: 3,
-            reps: 15
+            "sets": 3,
+            "reps": 15
         },
         "Squat Jumps": {
-            sets: 3,
-            reps: 6
+            "sets": 3,
+            "reps": 6
         },
         "Split Squat Jumps": {
-            sets: 2,
-            reps: 4
+            "sets": 2,
+            "reps": 4
         },
         "Skater Jumps": {
-            sets: 3,
-            reps: 6
+            "sets": 3,
+            "reps": 6
         }
     },
     "Weekly Run": "run"
@@ -164,12 +164,20 @@ function createWorkout() {
         if (currentDifficulty === "Hard") {
             repMult = 1.5
         } else repMult = 1
+        
+        const todayEntries = Array.isArray(todayExercises)
+            ? todayExercises
+            : Object.entries(todayExercises)
 
-        for (let i = 0; i < exercisesAmount; i++) {
-            if (((todayExercises[i][sets] * repMult) % 1) !== 0) { //if sets isn't nicely multiplicable by 1.5
-                finalOutput.textContent += `${Object.keys(todayExercises)[i]} - ${Object.values(todayExercises)[i][sets]} x ${Object.values(todayExercises)[i][reps] * repMult} \n`
-            } else finalOutput.textContent += `${Object.keys(todayExercises)[i]} - ${Object.values(todayExercises)[i][sets] * repMult} x ${Object.values(todayExercises)[i][reps]} \n`
-        }     
+        for (let i = 0; i < Math.min(exercisesAmount, todayEntries.length); i++) {
+            const [exercise, { sets, reps }] = todayEntries[i]
+
+            if (((sets * repMult) % 1) !== 0) { // if "sets" isn't nicely multiplicable by 1.5
+                finalOutput.textContent += `${exercise} - ${sets} x ${reps * repMult} \n`
+            } else {
+                finalOutput.textContent += `${exercise} - ${sets * repMult} x ${reps} \n`
+            }
+        }
     } else {
         let mileOrTime = Math.random()
         if (mileOrTime > 0.5) {
