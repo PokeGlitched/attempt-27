@@ -167,10 +167,8 @@ function createWorkout() {
             } else repMult = 1
 
             if (((todayExercises[i][sets] * repMult) % 1) !== 0) {
-
+                finalOutput.textContent += `${todayExercises[i]} - ${todayExercises[i][sets]} x ${todayExercises[i][reps]} \n`
             } 
-
-            finalOutput.textContent += `${todayExercises[i]} - ${todayExercises[i][sets]} x ${todayExercises[i][reps]} \n`
         }     
     } else {
         let mileOrTime = Math.random()
