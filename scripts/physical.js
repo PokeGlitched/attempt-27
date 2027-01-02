@@ -277,6 +277,8 @@ function checkStreak() {
     } else {
         streakChange = false
         JSON.stringify(streakChange)
+        let dateOfCheck = new Date
+        JSON.stringify(dateOfCheck)
         checkStreak()
     }
 }
