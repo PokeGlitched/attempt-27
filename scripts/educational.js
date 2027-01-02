@@ -17,6 +17,8 @@ makeNewStep.addEventListener("click", () => {
 
     let dragButton = document.createElement("button")
 
+    dragButton.textContent = "⠿"
+
     dragButton.addEventListener("pointerdown", (e) => {
         if (e.pointerType === "mouse" && e.button !== 0) return
 
