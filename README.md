@@ -9,3 +9,4 @@ This week, I wanted to not only make a good website through usage, but also thro
 - https://coolors.co/f4efea-b83258-23292e-1a7353-3b55d9 (super easy to use and i also included my pallete)
 - https://grid.layoutit.com/ (made imagining the landing page really easy)
 - https://www.w3schools.com/ (w tutorials for more complicated stuff)
+- https://devncoffee.com/simple-drag-drop-sortable-list-in-html-javascript/ (list code for educational)
