@@ -118,14 +118,24 @@ li a:hover {
         "title title title"
         "month group level"
         "date group buttons"
-        "workout workout workout";
+        "bottom bottom bottom";
     width: 100%;
     height: 80dvh;
 }
 
-.month, .date, .injured, .easy, .med, .hard, .workout, .title, .group, .level,
-:is(.month, .date, .injured, .easy, .med, .hard, .workout, .title, .group, .level),
-:is(.month, .date, .injured, .easy, .med, .hard, .workout, .title, .group, .level) * {
+.bottom {
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    grid-template-rows: 1fr; 
+    gap: 0px 0px; 
+    grid-template-areas: 
+    "checkin workout"; 
+    grid-area: bottom; 
+}
+
+.month, .date, .injured, .easy, .med, .hard, .workout, .checkin, .title, .group, .level,
+:is(.month, .date, .injured, .easy, .med, .hard, .workout, .checkin, .title, .group, .level),
+:is(.month, .date, .injured, .easy, .med, .hard, .workout, .checkin, .title, .group, .level) * {
     background-color: var(--warmer-tc);
     border-radius: 4px;
     color: var(--bg);
@@ -184,6 +194,12 @@ li a:hover {
 
 .workout {
     grid-area: workout;
+    align-content: center;
+    text-align: center;
+}
+
+.checkin {
+    grid-area: checkin;
     align-content: center;
     text-align: center;
 }
