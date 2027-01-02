@@ -13,18 +13,22 @@ const hardButton = document.getElementById("hard")
 
 injuredButton.addEventListener("click", () => {
     levelText.textContent = "Rehab"
+    createWorkout()
 })
 
 easyButton.addEventListener("click", () => {
     levelText.textContent = "Easy"
+    createWorkout()
 })
 
 mediumButton.addEventListener("click", () => {
     levelText.textContent = "Medium"
+    createWorkout()
 })
 
 hardButton.addEventListener("click", () => {
     levelText.textContent = "Hard"
+    createWorkout()
 })
 
 //#endregion
@@ -94,21 +98,4 @@ window.addEventListener("DOMContentLoaded", () => {
 
     createWorkout()
 })
-
-injuredButton.addEventListener("click", () => {
-    createWorkout()
-})
-
-easyButton.addEventListener("click", () => {
-    createWorkout()
-})
-
-mediumButton.addEventListener("click", () => {
-    createWorkout()
-})
-
-hardButton.addEventListener("click", () => {
-    createWorkout()
-})
-
 //#endregion
