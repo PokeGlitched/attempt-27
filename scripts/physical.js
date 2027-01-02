@@ -94,8 +94,8 @@ function createWorkout() {
 
 
 window.addEventListener("DOMContentLoaded", () => {
-    day.textContent = `${currentDate.getDay()}`
-    month.textContent = `${currentDate.getMonth()}`
+    day.textContent = `${currentDate.getDate()}`
+    month.textContent = `${currentDate.toLocaleString("en-US", {month: short})}`
 
     let today = Temporal.Now.plainDateISO().since("2027-01-01").days
 
