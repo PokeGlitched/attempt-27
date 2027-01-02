@@ -81,11 +81,11 @@ const workoutData = {
         },
         "Plank": {
             sets: 3,
-            durationSeconds: 45
+            reps: 45
         },
         "Wall Sit": {
             sets: 3,
-            durationSeconds: 45
+            reps: 45
         },
         "Crunches": {
             sets: 2,
