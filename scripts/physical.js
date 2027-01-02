@@ -34,12 +34,92 @@ hardButton.addEventListener("click", () => {
 //#endregion
 //#region workoutData
 const workoutData = {
-    "Pushups": ["Tricep Pushups", "Back Pushups", "Shoulder Pushups", "Chest Pushups"],
-    "Lower Body": ["Squats", "Bulgarian Split Squats", "Lunges", "Reverse Lunges", "Calf Raises"],
-    "Core Workout": ["Wall Sit", "Plank", "Dead Bugs", "Crunches", "Sit Ups"],
-    "Vertical Workout": ["Skater Jumps", "Pogos", "Squat Jumps", "Max Effort Jumps", "Split Squat Jumps"],
+    "Pushups": {
+        "Shoulder Pushups": {
+            sets: 2,
+            reps: 8
+        },
+        "Chest Pushups": {
+            sets: 3,
+            reps: 10
+        },
+        "Back Pushups": {
+            sets: 2,
+            reps: 10
+        },
+        "Tricep Pushups": {
+            sets: 2,
+            reps: 6
+        }
+    },
+    "Lower Body": {
+        "Squats": {
+            sets: 3,
+            reps: 15
+        },
+        "Bulgarian Split Squats": {
+            sets: 3,
+            reps: 8
+        },
+        "Reverse Lunges": {
+            sets: 2,
+            reps: 10
+        },
+        "Lunges": {
+            sets: 2,
+            reps: 10
+        },
+        "Calf Raises": {
+            sets: 3,
+            reps: 15
+        }
+    },
+    "Core Workout": {
+        "Dead Bugs": {
+            sets: 3,
+            reps: 8
+        },
+        "Plank": {
+            sets: 3,
+            durationSeconds: 45
+        },
+        "Wall Sit": {
+            sets: 3,
+            durationSeconds: 45
+        },
+        "Crunches": {
+            sets: 2,
+            reps: 15
+        },
+        "Sit Ups": {
+            sets: 2,
+            reps: 12
+        }
+    },
+    "Vertical Workout": {
+        "Max Effort Jumps": {
+            sets: 4,
+            reps: 3
+        },
+        "Pogos": {
+            sets: 3,
+            reps: 15
+        },
+        "Squat Jumps": {
+            sets: 3,
+            reps: 6
+        },
+        "Split Squat Jumps": {
+            sets: 2,
+            reps: 4
+        },
+        "Skater Jumps": {
+            sets: 3,
+            reps: 6
+        }
+    },
     "Weekly Run": "run"
-}
+};
 //#endregion
 //#region engine
 
