@@ -55,7 +55,7 @@ const workoutData = {
     "Lower Body": {
         "Squats": {
             sets: 3,
-            reps: 15
+            reps: 16
         },
         "Bulgarian Split Squats": {
             sets: 3,
@@ -71,7 +71,7 @@ const workoutData = {
         },
         "Calf Raises": {
             sets: 3,
-            reps: 15
+            reps: 16
         }
     },
     "Core Workout": {
@@ -81,15 +81,15 @@ const workoutData = {
         },
         "Plank": {
             sets: 3,
-            reps: 45
+            reps: 60
         },
         "Wall Sit": {
             sets: 3,
-            reps: 45
+            reps: 60
         },
         "Crunches": {
             sets: 2,
-            reps: 15
+            reps: 16
         },
         "Sit Ups": {
             sets: 2,
@@ -158,8 +158,19 @@ function createWorkout() {
 
         finalOutput.textContent = ""
         finalOutput.style.whiteSpace = "pre-line"
+        
         for (let i = 0; i < exercisesAmount; i++) {
-            finalOutput.textContent += `${todayExercises[i]} \n`
+            let repMult
+
+            if (currentDifficulty === "Hard") {
+                repMult = 1.5
+            } else repMult = 1
+
+            if (((todayExercises[i][sets] * repMult) % 1) !== 0) {
+
+            } 
+
+            finalOutput.textContent += `${todayExercises[i]} - ${todayExercises[i][sets]} x ${todayExercises[i][reps]} \n`
         }     
     } else {
         let mileOrTime = Math.random()
