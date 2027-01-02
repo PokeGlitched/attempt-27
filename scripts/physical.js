@@ -95,4 +95,20 @@ window.addEventListener("DOMContentLoaded", () => {
     createWorkout()
 })
 
+injuredButton.addEventListener("click", () => {
+    createWorkout()
+})
+
+easyButton.addEventListener("click", () => {
+    createWorkout()
+})
+
+mediumButton.addEventListener("click", () => {
+    createWorkout()
+})
+
+hardButton.addEventListener("click", () => {
+    createWorkout()
+})
+
 //#endregion
