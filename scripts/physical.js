@@ -295,7 +295,6 @@ dailyDone.addEventListener("click", () => {
         streakNumber.textContent = `${currentStreakNumber}`
 
         localStorage.setItem(JSON.stringify(currentStreakNumber))
-
     } else {
         dailyDone.classList.add("strikethrough")
         dailyDoneText.classList.add("strikethrough")
