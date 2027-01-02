@@ -148,13 +148,9 @@ function createWorkout() {
 
         let exercisesAmount = 0
 
-        if (currentDifficulty === "Rehab") {
-            exercisesAmount = 1
-        } else if (currentDifficulty === "Easy") {
+        if (currentDifficulty === "Rehab" || "Easy") {
             exercisesAmount = 2
-        } else if (currentDifficulty === "Medium") {
-            exercisesAmount = 3
-        } else if (currentDifficulty === "Hard") {
+        } else if (currentDifficulty === "Medium" || "Hard") {
             exercisesAmount = 4
         }
 
