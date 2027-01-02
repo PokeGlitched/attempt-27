@@ -80,6 +80,15 @@ function createWorkout() {
         for (let i = 0; i < exercisesAmount; i++) {
             finalOutput.textContent += `${todayExercises[i]} \n`
         }     
+    } else {
+        let mileOrTime = Math.random()
+        if (mileOrTime > 0.5) {
+            let mileage = (Math.round(Math.random * 4)) + 3
+            finalOutput.textContent = `${mileage} mile long run today!`
+        } else {
+            let time = (Math.round(Math.round * 40)) + 20
+            finalOutput.textContent = `${time} minute long run today`
+        }
     }
 }
 
