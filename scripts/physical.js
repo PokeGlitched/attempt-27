@@ -50,7 +50,7 @@ const month = document.getElementById("month")
 const group = document.getElementById("group")
 
 function createWorkout() {
-    if (group.textContent !== "run") {
+    if (group.textContent !== "Weekly Run") {
         let currentWorkoutGroup = group.textContent
 
         let potentialExercises = workoutData[currentWorkoutGroup]
