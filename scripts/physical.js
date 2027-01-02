@@ -1,3 +1,4 @@
+import { sampleSize } from 'es-toolkit/array'
 //#region level and button declaration & text change code
 
 const levelText = document.getElementById("workoutStrength")
@@ -29,10 +30,10 @@ hardButton.addEventListener("click", () => {
 //#endregion
 //#region workoutData
 const workoutData = {
-    "Push-ups": ["triceps", "back", "shoulder", "chest"],
-    "Lower Body": ["squats", "split-squats", "lunges", "reverse-lunges", "calf-raises"],
-    "Core Workout": ["wall-sit", "plank", "dead-bugs", "crunch", "sit-ups"],
-    "Vertical Workout": ["laterals", "pogos", "squat-jumps", "max-effort", "split-squat-jumps"],
+    "Pushups": ["Tricep Pushups", "Back Pushups", "Shoulder Pushups", "Chest Pushups"],
+    "Lower Body": ["Squats", "Bulgarian Split Squats", "Lunges", "Reverse Lunges", "Calf Raises"],
+    "Core Workout": ["Wall Sit", "Plank", "Dead Bugs", "Crunches", "Sit Ups"],
+    "Vertical Workout": ["Skater Jumps", "Pogos", "Squat Jumps", "Max Effort Jumps", "Split Squat Jumps"],
     "Weekly Run": "run"
 }
 //#endregion
@@ -68,11 +69,14 @@ function createWorkout() {
             exercisesAmount = 4
         }
 
+        let todayExercises = sampleSize(potentialExercises, exercisesAmount)
+
+        finalOutput.textContent = ""
+        finalOutput.style.whiteSpace = "pre-line"
         for (let i = 0; i < exercisesAmount + 1; i++) {
-            
-        }
-        }
-    
+            finalOutput.textContent += `${todayExercises[i]} \n`
+        }     
+    }
 }
 
 
@@ -87,6 +91,8 @@ window.addEventListener("DOMContentLoaded", () => {
     let currentWorkoutGroup = Object.keys(workoutData)[workoutNumber]
 
     group.textContent = `${currentWorkoutGroup}`
+
+    createWorkout()
 })
 
 //#endregion
