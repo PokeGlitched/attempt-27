@@ -264,15 +264,20 @@ correctDifficulty.addEventListener("click", () => {
 const streakNumber = document.getElementById("streakNumber")
 
 function checkStreak() {
-    let streakChange = (JSON.parse("streakChange"))
-    if (streakChange !== undefined || streakChange !== null) {
-        if (streakChange === false) {
+    let streakChange = JSON.parse("streakChange")
+    let dateOfCheck = JSON.parse("dateOfCheck")
+    if (streakChange !== undefined || dateOfCheck !== undefined) {
+        if (streakChange === false || dateOfCheck !== new Date) {
             streakNumber.textContent = 0
             let currentStreakNumber = 0
+            dateOfCheck = new Date
             JSON.stringify(currentStreakNumber)
+            JSON.stringify(dateOfCheck)
         } else {
             let currentStreakNumber = JSON.parse("currentStreakNumber")
             streakNumber.textContent = `${currentStreakNumber}`
+            streakChange = false
+            dateOfCheck = new Date
         }
     } else {
         streakChange = false
@@ -283,7 +288,7 @@ function checkStreak() {
     }
 }
 
-function updateStreak {
+function updateStreak() {
     let streakChange = (JSON.parse("streakChange"))
     if (streakChange !== undefined || streakChange !== null) {
         if (streakChange === false) {
