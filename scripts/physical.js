@@ -194,7 +194,13 @@ function createWorkout() {
         finalOutput.textContent += `OR \n`
         
         let time = (Math.round(Math.random() * 4)) + 2
-        if (currentDifficulty === "Hard") {
+        if (currentDifficulty === "Rehab") {
+            time = (Math.round(Math.random())) + 1
+        } else if (currentDifficulty === "Easy") {
+            time -= 2
+        } else if (currentDifficulty === "Medium") {
+            time += 0
+        } else if (currentDifficulty === "Hard") {
             time += 2
         }
         finalOutput.textContent += `${time * 10} minute long run today`
