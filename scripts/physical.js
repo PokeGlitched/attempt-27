@@ -73,7 +73,7 @@ function createWorkout() {
 
         finalOutput.textContent = ""
         finalOutput.style.whiteSpace = "pre-line"
-        for (let i = 0; i < exercisesAmount + 1; i++) {
+        for (let i = 0; i < exercisesAmount; i++) {
             finalOutput.textContent += `${todayExercises[i]} \n`
         }     
     }
