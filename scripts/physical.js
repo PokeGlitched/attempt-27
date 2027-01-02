@@ -261,4 +261,10 @@ correctDifficulty.addEventListener("click", () => {
     }
 })
 
+const streakNumber = document.getElementById("streakNumber")
+
+function checkStreak() {
+    
+}
+
 //#endregion
