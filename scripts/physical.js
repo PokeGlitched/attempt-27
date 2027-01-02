@@ -230,4 +230,20 @@ window.addEventListener("DOMContentLoaded", () => {
 
     createWorkout()
 })
+
+
+const dailyDone = document.getElementById("dailyDone")
+
+const dailyDoneText = document.getElementById("dailyDoneText")
+
+dailyDone.addEventListener("click", () => {
+    if (dailyDoneText.classList.contains("strikethrough")) {
+        dailyDone.classList.remove("strikethrough")
+        dailyDoneText.classList.remove("strikethrough")
+    } else {
+        dailyDone.classList.add("strikethrough")
+        dailyDoneText.classList.add("strikethrough")
+    }
+})
+
 //#endregion
