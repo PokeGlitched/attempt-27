@@ -16,8 +16,7 @@ makeNewStep.addEventListener("click", () => {
     let dragButton = document.createElement("button")
 
     dragButton.addEventListener("click", () => {
-        // move up or down
-        // resave everything to ls
+        
     })
 
     let stepText = document.createElement("span")
