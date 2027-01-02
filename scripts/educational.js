@@ -17,8 +17,10 @@ makeNewStep.addEventListener("click", () => {
 
     let dragButton = document.createElement("button")
 
-    dragButton.addEventListener("pointerdown", () => {
+    dragButton.addEventListener("pointerdown", (e) => {
         activeStep = step
+        
+        dragButton.setPointerCapture(e)
     })
 
     dragButton.addEventListener("pointerup", () => {
