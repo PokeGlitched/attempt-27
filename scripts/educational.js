@@ -4,6 +4,8 @@ const makeNewStep = document.getElementById("makeNewStep")
 
 const allSteps = document.getElementById("steps")
 
+let activeStep = null
+
 makeNewStep.addEventListener("click", () => {
     let newStepText = stepInput.value.trim()
 
